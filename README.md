@@ -5,7 +5,7 @@ Create beautiful, glassmorphism-style wedding invitations with real-time editing
 ## 🌐 Live Demo
 
 🔗 **Live Site:** 
-[https://imgdocconverter.netlify.app/](https://imgdocconverter.netlify.app/)
+[https://weddinginvitationtemplates.netlify.app/](https://weddinginvitationtemplates.netlify.app/)
 
 ## ✨ Features
 
